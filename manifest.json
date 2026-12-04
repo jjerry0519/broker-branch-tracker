@@ -2112,14 +2112,14 @@
     "2026-11-02": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-02.parquet",
       "rows": {
-        "flows": 306317
+        "flows": 306321
       },
       "sweep_done": true
     },
     "2026-11-03": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-03.parquet",
       "rows": {
-        "flows": 388446
+        "flows": 388448
       },
       "sweep_done": true
     },
@@ -2140,144 +2140,151 @@
     "2026-11-06": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-06.parquet",
       "rows": {
-        "flows": 413795
+        "flows": 416492
       },
       "sweep_done": true
     },
     "2026-11-09": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-09.parquet",
       "rows": {
-        "flows": 313014
+        "flows": 332863
       },
       "sweep_done": true
     },
     "2026-11-10": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-10.parquet",
       "rows": {
-        "flows": 334750
+        "flows": 357049
       },
       "sweep_done": true
     },
     "2026-11-11": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-11.parquet",
       "rows": {
-        "flows": 301215
+        "flows": 322785
       },
       "sweep_done": true
     },
     "2026-11-12": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-12.parquet",
       "rows": {
-        "flows": 316413
+        "flows": 340006
       },
       "sweep_done": true
     },
     "2026-11-13": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-13.parquet",
       "rows": {
-        "flows": 278418
+        "flows": 300615
       },
       "sweep_done": true
     },
     "2026-11-16": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-16.parquet",
       "rows": {
-        "flows": 279502
+        "flows": 301585
       },
       "sweep_done": true
     },
     "2026-11-17": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-17.parquet",
       "rows": {
-        "flows": 242003
+        "flows": 262424
       },
       "sweep_done": true
     },
     "2026-11-18": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-18.parquet",
       "rows": {
-        "flows": 229015
+        "flows": 249638
       },
       "sweep_done": true
     },
     "2026-11-19": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-19.parquet",
       "rows": {
-        "flows": 242810
+        "flows": 265036
       },
       "sweep_done": true
     },
     "2026-11-20": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-20.parquet",
       "rows": {
-        "flows": 211995
+        "flows": 234043
       },
       "sweep_done": true
     },
     "2026-11-23": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-23.parquet",
       "rows": {
-        "flows": 155854
+        "flows": 175399
       },
       "sweep_done": true
     },
     "2026-11-24": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-24.parquet",
       "rows": {
-        "flows": 96134
+        "flows": 109586
       },
       "sweep_done": true
     },
     "2026-11-25": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-25.parquet",
       "rows": {
-        "flows": 106651
+        "flows": 125686
       },
       "sweep_done": true
     },
     "2026-11-26": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-26.parquet",
       "rows": {
-        "flows": 80122
+        "flows": 97115
       },
       "sweep_done": true
     },
     "2026-11-27": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-27.parquet",
       "rows": {
-        "flows": 63231
+        "flows": 79802
       },
       "sweep_done": true
     },
     "2026-11-30": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-11/2026-11-30.parquet",
       "rows": {
-        "flows": 58941
+        "flows": 77070
       },
       "sweep_done": true
     },
     "2026-12-01": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-12/2026-12-01.parquet",
       "rows": {
-        "flows": 57264
+        "flows": 77310
       },
       "sweep_done": true
     },
     "2026-12-02": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-12/2026-12-02.parquet",
       "rows": {
-        "flows": 38723
+        "flows": 59266
       },
       "sweep_done": true
     },
     "2026-12-03": {
       "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-12/2026-12-03.parquet",
       "rows": {
-        "flows": 21384
+        "flows": 41333
+      },
+      "sweep_done": true
+    },
+    "2026-12-04": {
+      "flows": "https://github.com/jjerry0519/broker-branch-tracker-data/releases/download/data-2026-12/2026-12-04.parquet",
+      "rows": {
+        "flows": 21565
       },
       "sweep_done": true
     }
   },
-  "updated": "2026-12-03T22:40:02.719595+00:00",
+  "updated": "2026-12-04T22:50:12.130002+00:00",
   "board_date": "2026-12-04"
 }
